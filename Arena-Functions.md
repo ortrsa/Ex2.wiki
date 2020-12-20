@@ -1,4 +1,4 @@
-# Arena-Functions  
+
 ## updateEdge :
  gets a CL_Pokemon and a directed weighted graph and returns on which edge the pokemon is on.  
 ## isFree :
