@@ -1,4 +1,4 @@
-## Ex2 
+
 # Init :
 sets the arena for the given level by loading the graph getting the game pokemons and update there edges and adding the agents at the src of the high valued pokemons .  
 # MoveAgents :
