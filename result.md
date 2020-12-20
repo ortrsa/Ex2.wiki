@@ -1,1 +1,1 @@
-![res](https://i.ibb.co/Nr6Gwdh/Updated-Res-xlsx-Excel-20-12-2020-18-42-14-3.png)
+<a href="https://ibb.co/Nr6Gwdh"><img src="https://i.ibb.co/2S7pX12/Updated-Res-xlsx-Excel-20-12-2020-18-42-14-3.png" alt="Updated-Res-xlsx-Excel-20-12-2020-18-42-14-3" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>tumblr transparent png</a><br />
